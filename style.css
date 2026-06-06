@@ -1,0 +1,24 @@
+body{
+    margin-top: 50px;
+    text-align: center;
+    color: white;
+    background-color: rgb(42, 122, 53);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+    font-size: 35px;
+    }
+h1{
+    color: goldenrod;
+}
+#btn,#new-btn{
+    width: 250px;
+    height: 50px;
+    color: #016f32;
+    background-color: goldenrod;
+    text-shadow: 0 0 3px #016f32;
+    border: none;
+    border-radius: 5px;
+    font-weight: bolder;
+    font-size: larger;
+    margin-top: 7px;
+}
